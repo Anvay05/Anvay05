@@ -6,6 +6,10 @@ I’m a B.Tech student in AI & Data Science at ITM Skills University. I like bui
 
 Hackathons are where I get to try those ideas out. I enjoy figuring out the smallest version someone can actually use, getting a demo working, and seeing what people do with it. The part I like most is turning a rough idea into something I can hand to a friend and say, “Try this.”
 
+## Tech stack
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222222) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
+
 ## What I’ve built
 
 | Project | What it does |
