@@ -1,5 +1,3 @@
-![Pixel art of Anvay building a web app at his desk](https://github.com/user-attachments/assets/76e2bc96-96ce-4851-b761-03e2462bae40)
-
 # Hi, I’m Anvay 👋
 
 I’m a B.Tech student in AI & Data Science at ITM Skills University. I like building ideas into web apps, especially when they solve a problem I can explain in one sentence.
