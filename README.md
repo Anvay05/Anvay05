@@ -33,9 +33,9 @@ Hackathons are where I get to try those ideas out. I enjoy figuring out the smal
 
 [![GitHub followers](https://img.shields.io/github/followers/Anvay05?style=flat-square&logo=github&label=Followers&color=6d58b5)](https://github.com/Anvay05?tab=followers) [![Kaliyona stars](https://img.shields.io/github/stars/Anvay05/Kaliyona?style=flat-square&logo=github&label=Kaliyona%20stars&color=6d58b5)](https://github.com/Anvay05/Kaliyona/stargazers) [![Carely stars](https://img.shields.io/github/stars/Anvay05/Carely?style=flat-square&logo=github&label=Carely%20stars&color=6d58b5)](https://github.com/Anvay05/Carely/stargazers)
 
-[![GitHub contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Anvay05&theme=github-dark&hide_border=true&custom_title=Contribution%20activity)](https://github.com/Anvay05#contribution-graph)
+[![GitHub contribution activity graph](https://ghchart.rshah.org/6d58b5/Anvay05)](https://github.com/Anvay05#js-contribution-activity-description)
 
-[View contribution history](https://github.com/Anvay05#contribution-graph) · [Browse repositories](https://github.com/Anvay05?tab=repositories)
+[View contribution history](https://github.com/Anvay05#js-contribution-activity-description) · [Browse repositories](https://github.com/Anvay05?tab=repositories)
 
 ## Let’s collaborate
 
